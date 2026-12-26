@@ -18,6 +18,7 @@ Climate change is one of the most pressing global issues of our time. This list 
 - **[En-ROADS](https://www.climateinteractive.org/tools/en-roads/)** – A global climate simulator for testing policy and technology solutions.
 - **[Project Drawdown Tools](https://drawdown.org/solutions)** – Practical tools and resources focused on reducing carbon emissions.
 - **[Open Climate](https://openclimate.network/)** – Open-source platform for global climate accounting and governance.
+- [EUDR Express 4.0.0](https://mb-global-marketplace-commercial.pages.dev/?lang=en) — Offline Windows x64 compliance workstation for EU Deforestation Regulation (EUDR) GeoJSON polygon validation and DDS documentation.
   
 ## Datasets & APIs
 
