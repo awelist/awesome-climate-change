@@ -16,6 +16,7 @@ Climate change is one of the most pressing global issues of our time. This list 
 
 - **[Climate TRACE](https://www.climatetrace.org/)** – Tracks greenhouse gas emissions globally using satellite imagery and AI.
 - **[En-ROADS](https://www.climateinteractive.org/tools/en-roads/)** – A global climate simulator for testing policy and technology solutions.
+- **[EUDR Express Enterprise](https://mb-global-marketplace-commercial.pages.dev/?lang=en)** – Commercial offline Windows x64 workstation for EU Deforestation Regulation (EUDR) GeoJSON polygon validation and DDS documentation preparation.
 - **[Project Drawdown Tools](https://drawdown.org/solutions)** – Practical tools and resources focused on reducing carbon emissions.
 - **[Open Climate](https://openclimate.network/)** – Open-source platform for global climate accounting and governance.
   
